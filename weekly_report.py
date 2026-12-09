@@ -1,4 +1,4 @@
-"""Short plain-text report of a weekly stories run, for `hermes send` (Telegram). Titles and counts only, no commentary.
+"""Short plain-text report of a weekly stories run, for `tg send` (Telegram). Titles and counts only, no commentary.
 
 Usage: weekly_report.py --week 2026-W42 --log RUN_LOG --usd0 7.74
 """
